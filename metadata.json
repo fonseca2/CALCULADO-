@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Importação MVP",
+  "description": "Uma ferramenta simples para calcular custos de importação, taxas e margens de lucro.",
+  "requestFramePermissions": []
+}
